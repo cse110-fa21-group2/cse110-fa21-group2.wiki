@@ -10,7 +10,7 @@ EzPzRecipeManager (pronounced 'ehs pehs') is a SPA built with vanilla JS and Boo
 
 See [Project Layout and Architecture](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Project-Layout) for more information. 
 
-# Testing Locall Quick Start
+# Testing Locally Quick Start
 
 1. Make sure you've `git pull`ed and have the most recent tests under the /__tests__ directory.
 2. In your terminal, run `npm install --save-dev jest babel-jest @babel/core @babel/preset-env puppeteer jest-puppeteer`. This installs necessary dependencies.

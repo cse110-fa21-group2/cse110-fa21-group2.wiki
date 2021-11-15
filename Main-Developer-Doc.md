@@ -6,6 +6,10 @@ If you introduce any new tools that others will have to use, **link to the corre
 
 For our standards on labeling GitHub Issues, Pull Requests, and using the Project Board, check [GitHub Etiquette](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/GitHub-Etiquette).
 
+# Estimating work with Story Points
+
+We estimate the amount of work a feature will take based on 'story points', and do our best to make sure everyone takes on a fair amount of work. See [The Atlassian's article on story points](https://www.atlassian.com/agile/project-management/estimation) for more information.
+
 # General Layout
 
 EzPzRecipeManager (pronounced 'ehs pehs') is a SPA built with vanilla JS and Bootstrap. Recipes are fetched from TODO API.

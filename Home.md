@@ -10,6 +10,9 @@ We have made the project pitch to our supervisor and are beginning development.
 
 ## Developing
 
+### Style
+Please look at the [Style Guide](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Main-Developer-Doc#style-guide) section of the Main Dev Doc for more information.
+
 ## Testing
 
 ## Staging and Production

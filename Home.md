@@ -18,7 +18,7 @@ Add other pages as necessary. For example, if the API is involved and devs need 
 
 ## Project Layout
 
-## Documenting.
+## Documenting
 
 This Wiki is where you should add your documentation. Make sure your documentation is human readable. Create new pages as you see fit. This is all subject to change if we find that some pages are redundant. See [GitHub Etiquette](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/GitHub-Etiquette) for rules and practices on documenting your work. 
 

@@ -24,8 +24,24 @@ This scale is for a single person. It may be possible to split some tasks up int
 
 See [The Atlassian's article on story points](https://www.atlassian.com/agile/project-management/estimation) for more context.
 
-# General Layout
+# Repo Overview
 
+### The `__tests__` folder
+Stores all files for e2e and unit testing
+
+### The `admin` folder
+Stores all miscellaneous administrative work (i.e. brainstorming sheets, canvas assignments)
+
+### The `proof of concept` folder
+Stores our exploratory/experimental code. This will eventually be moved out of the repo.
+
+### The `source` folder
+Stores all of our source files (JS, CSS, HTML files)
+
+### The `specs` folder
+Stores our Architectural Design Records (ADRs) and other, finalized (but fluid) design specs. 
+
+# Software Architecture
 EzPzRecipeManager (pronounced 'ehs pehs') is a SPA built with vanilla JS and Bootstrap. Recipes are fetched from TODO API.
 
 See [Project Layout and Architecture](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Project-Layout) for more information.

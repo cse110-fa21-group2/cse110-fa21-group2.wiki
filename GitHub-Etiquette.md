@@ -17,7 +17,7 @@ When creating branches for a task (one or multiple GitHub Issues), please follow
 
 ## Pull Requests
 
-When you create a pull request for anything that isn't just documentation, follow the template format when applicable. When requesting reviewers, in addition to you immediate supervisor or task partner, add the Team Leads (Fred and Harry) as reviewers. *Remember to link issues associated with the request.*
+When you create a pull request for anything that isn't just documentation, follow the template format when applicable. When requesting reviewers, in addition to your immediate supervisor or task partner, add the Team Leads (Fred and Harry) as reviewers. *Remember to link issues associated with the request.*
 
 ## The Project Board
 

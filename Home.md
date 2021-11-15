@@ -41,7 +41,7 @@ The testing team will work to streamline this process.
 
 ### CI/CD Pipeline
 
-On creation of a pull request, a GitHub Actions workflow will run that runs all tests created by the testing team, as well as a stock linter. 
+On creation of a pull request, a GitHub Actions workflow will run that runs all tests created by the testing team. Testing team will soon add a stock linter to the pipeline.
 
 ## Staging and Production
 

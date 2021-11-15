@@ -1,6 +1,6 @@
 # Documenting and GitHub
 
-Documentation is a shared responsibility. Some of us will have to take over each others' tasks and code, so make sure it is documented well. **_Edit this wiki whenever you make any major changes_**. Also, **_Do not wait to write the documentation._** You may be gone for a few days and forget how something worked, or, more likely, someone else will need to take over your task while you're off for the day and needs to be able to quickly get up to speed without sifting through source code. 
+Documentation is a shared responsibility. Some of us will have to take over each others' tasks and code, so make sure it is documented well. Edit this wiki whenever you make any major changes. Also, **_Do not wait to write the documentation._** You may be gone for a few days and forget how something worked, or, more likely, someone else will need to take over your task while you're off for the day and needs to be able to quickly get up to speed without sifting through source code. 
 
 If you introduce any new tools that others will have to use, **link to the correct documentation** for that tool for everyone's convenience, and to ensure no one is using outdated docs. 
 

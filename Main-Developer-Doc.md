@@ -18,6 +18,14 @@ See [Project Layout and Architecture](https://github.com/cse110-fa21-group2/cse1
 
 We follow the [W3Schools' style guide for HTML](https://www.w3schools.com/html/html5_syntax.asp).
 
+## CSS
+
+TODO
+
+## JavaScript
+
+TODO
+
 # Testing Locally Quick Start
 
 1. Make sure you've `git pull`ed and have the most recent tests under the /__tests__ directory.

@@ -1,6 +1,11 @@
 ## Creating and resolving Issues
 
-Please choose the correct issue template for your issue to ensure assignees have something clear to work on. 
+Please choose the correct issue template for your issue to ensure assignees have something clear to work on. Please follow this checklist to make sure issues are linked to the Project Board:
+
+1. *Follow the template*
+2. Assign the Assignees
+3. Select the correct labels (some should automatically populate, add more as needed)
+4. Select the corresponding project (i.e. "pre-alpha Build")
 
 ## Branches
 
@@ -8,7 +13,7 @@ When creating branches for a task (one or multiple GitHub Issues), please follow
 
 ## Pull Requests
 
-When you create a pull request for anything that isn't just documentation, follow the template format when applicable. When requesting reviewers, in addition to you immediate supervisor or task partner, add the Team Leads (Fred and Harry) as reviewers. 
+When you create a pull request for anything that isn't just documentation, follow the template format when applicable. When requesting reviewers, in addition to you immediate supervisor or task partner, add the Team Leads (Fred and Harry) as reviewers. *Remember to link issues associated with the request.*
 
 ## The Project Board
 

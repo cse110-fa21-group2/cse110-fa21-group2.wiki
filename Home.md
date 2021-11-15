@@ -1,6 +1,6 @@
 # Current development status
 
-We have made the project pitch to our supervisor and are beginning development. We have completed 1 Agile sprint as of 11/14/2021, and are on track for two more. 
+We have made the project pitch to our supervisor and are in development. We have completed 1 Agile sprint as of 11/14/2021, and are on track for two more. 
 
 # Wiki Overview 
 1. [Home](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki): That's this page. All the Quick Starts should be here (i.e. for testing, layout of project, dependencies, API, launching to production).

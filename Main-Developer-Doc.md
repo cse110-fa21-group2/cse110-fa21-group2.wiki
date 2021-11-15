@@ -8,8 +8,19 @@ For our standards on labeling GitHub Issues, Pull Requests, and using the Projec
 
 # Estimating work with Story Points
 
-We estimate the amount of work a feature will take based on 'story points', and do our best to make sure everyone takes on a fair amount of work. 
+We estimate the amount of work a feature will take based on 'story points', and do our best to make sure everyone takes on a fair amount of work. Roughly, our scale is as follows:
 
+| Pts | Amount of Work                                                      |
+|-----|---------------------------------------------------------------------|
+| 1   | Can do multiple of these in an afternoon                            |
+| 3   | Can be done in an afternoon                                         |
+| 5   | May take a whole day or 1.5 afternoons                              |
+| 7   | May take several days                                               |
+| 13  | May take a week                                                     |
+| 17  | May take over a week                                                |
+| 20+ | Untenable amount of work for a single person, split this up |
+
+This scale is for a single person. It may be possible to split some tasks up into multiple smaller components to be finished by multiple people simultaneously, but it is harder to estimate how much work something is when accounting for multiple simultaneous workers. 
 
 See [The Atlassian's article on story points](https://www.atlassian.com/agile/project-management/estimation) for more context.
 

@@ -1,12 +1,25 @@
 # Current development status
 
-We have made the project pitch to our supervisor and are beginning development.
+We have made the project pitch to our supervisor and are beginning development. We have completed 1 Agile sprint as of 11/14/2021, and are on track for two more. 
+
+# Wiki Overview 
+Home- All the Quick Starts should be here (i.e. for testing, layout of project, dependencies, API, launching to production).
+General Tips- This is where we all put together tips and insights. For example, this goes over some good coding practices for our project as mentioned in lecture for quick reference.
+GitHub Etiquette- Goes over how we use GitHub Issues and the Project Board
+Main Dev Doc- This is where function and file documentation will be, as well our style guide.
+Project Layout- This is where the architecture designs will live.
+Testing Locally and the Pipeline- This is where we go over how to test locally, and how testing via GitHub Actions work (it should be very simple).
+Add other pages as necessary. For example, if the API is involved and devs need to know about how it works, you may want to put that into and "API" page.
 
 # Developer Quick Start
 
 ## GitHub Etiquette 
 
 ## Project Layout
+
+## Documenting.
+
+This Wiki is where you should add your documentation. Make sure your documentation is human readable. Create new pages as you see fit. This is all subject to change if we find that some pages are redundant. See [GitHub Etiquette](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/GitHub-Etiquette) for rules and practices on documenting your work. 
 
 ## Developing
 

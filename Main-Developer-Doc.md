@@ -29,16 +29,16 @@ See [The Atlassian's article on story points](https://www.atlassian.com/agile/pr
 ### The [`__tests__`](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/__tests__) folder
 Stores all files for e2e and unit testing
 
-### The `[admin](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/admin)` folder
+### The [`admin`](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/admin) folder
 Stores all miscellaneous administrative work (i.e. brainstorming sheets, canvas assignments)
 
-### The `[proof of concept](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/proof%20of%20concept)` folder
+### The [`proof of concept`](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/proof%20of%20concept)` folder
 Stores our exploratory/experimental code. This will eventually be moved out of the repo.
 
-### The `[source](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/source)` folder
+### The [`source`](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/source) folder
 Stores all of our source files (JS, CSS, HTML files)
 
-### The `[specs](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/specs)` folder
+### The [`specs`](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/specs) folder
 Stores our Architectural Design Records (ADRs) and other, finalized (but fluid) design specs. 
 
 # Software Architecture

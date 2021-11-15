@@ -12,7 +12,7 @@ We have made the project pitch to our supervisor and are beginning development. 
 
 Add other pages as necessary. For example, if the API is involved and devs need to know about how it works, you may want to put that into and "API" page.
 
-# Developer Quick Start
+# Developer Quick Starts
 
 ## GitHub Etiquette 
 
@@ -28,6 +28,20 @@ This Wiki is where you should add your documentation. Make sure your documentati
 Please look at the [Style Guide](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Main-Developer-Doc#style-guide) section of the Main Dev Doc for more information.
 
 ## Testing
+
+### Testing Locally
+
+1. Make sure you've `git pull`ed and have the most recent tests under the /__tests__ directory.
+2. In your terminal, run `npm install --save-dev jest babel-jest @babel/core @babel/preset-env puppeteer jest-puppeteer`. This installs necessary dependencies.
+3. Write your tests under existing or new files in `/__tests__`
+4. To run these tests only, run in your terminal: `npm test ./__tests__/{TEST_FILE_NAME_.js}`
+5. To run all tests (including those you wrote), run: `npm run test`
+
+The testing team will work to streamline this process. 
+
+### CI/CD Pipeline
+
+On creation of a pull request, a GitHub Actions workflow will run that runs all tests created by the testing team, as well as a stock linter. 
 
 ## Staging and Production
 

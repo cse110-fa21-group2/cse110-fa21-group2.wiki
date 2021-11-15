@@ -1,11 +1,19 @@
-# Creating and resolving Issues
+## Creating and resolving Issues
 
-# Branches
+Please choose the correct issue template for your issue to ensure assignees have something clear to work on. 
 
-# Pull Requests
+## Branches
 
-# The Project Board
 
-# Staging and Netlify
 
-# Production 
+## Pull Requests
+
+## The Project Board
+
+
+
+## Staging and Netlify
+
+TODO- Assigned to Faris
+
+## Production 

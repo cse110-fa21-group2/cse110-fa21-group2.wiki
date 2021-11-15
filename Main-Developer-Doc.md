@@ -10,7 +10,13 @@ For our standards on labeling GitHub Issues, Pull Requests, and using the Projec
 
 EzPzRecipeManager (pronounced 'ehs pehs') is a SPA built with vanilla JS and Bootstrap. Recipes are fetched from TODO API.
 
-See [Project Layout and Architecture](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Project-Layout) for more information. 
+See [Project Layout and Architecture](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Project-Layout) for more information.
+
+# Style Guide
+
+## HTML 
+
+We follow the [W3Schools' style guide for HTML](https://www.w3schools.com/html/html5_syntax.asp).
 
 # Testing Locally Quick Start
 

@@ -56,7 +56,7 @@ See [Testing Locally and the Pipeline](https://github.com/cse110-fa21-group2/cse
 
 # The Pipeline
 
-Automatic unit testing and end-to-end testing is run by a [GitHub Actions Workflow](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions). This workflow triggers on any **pushes **or **pull requests** into **main, testing, or staging** branches (staging branches being labeled with week#-task). 
+Automatic unit testing and end-to-end testing is run by a [GitHub Actions Workflow](https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions). This workflow triggers on all pull requests. 
 
 As normal contributor, you do not need to worry about the workflow, the main thing it's meant to catch are failures in interconnected parts that you may have missed when working on your tasks. 
 

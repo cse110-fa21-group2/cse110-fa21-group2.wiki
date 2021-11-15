@@ -7,6 +7,10 @@ Please choose the correct issue template for your issue to ensure assignees have
 3. Select the correct labels (some should automatically populate, add more as needed)
 4. Select the corresponding project (i.e. "pre-alpha Build")
 
+### Story Points
+
+The issue templates may ask for how many `story points` a task is worth. See [Estimating work with Story Points](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Main-Developer-Doc#estimating-work-with-story-points) on the Main Dev Doc for more info.
+
 ## Branches
 
 When creating branches for a task (one or multiple GitHub Issues), please follow the format of **task#-TASK-NAME**. Our CI pipeline only runs automatically for branches following this naming pattern.

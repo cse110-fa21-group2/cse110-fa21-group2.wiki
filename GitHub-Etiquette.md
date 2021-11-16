@@ -17,7 +17,13 @@ When creating branches for a task (one or multiple GitHub Issues), please follow
 
 ## Pull Requests
 
-When you create a pull request for anything that isn't just documentation, follow the template format when applicable. When requesting reviewers, in addition to your immediate supervisor or task partner, add the Team Leads (Fred and Harry) as reviewers. *Remember to link issues associated with the request.*
+When you create a pull request for anything that isn't just documentation, follow the template format when applicable. Request at least two reviewers- any persons on the team are acceptable but try to request people who are associated with the task in some way. *Remember to link issues associated with the request.*
+
+**Documentation does not need a pull request and can be pushed directly to the main branch.**
+
+### Criteria for merging pull requests
+
+Pull Requests should only be merged upon full agreement by reviewers. As long as the code matches the stated goals, meets the specs laid out by requesters/designers, and passes all workflow checks, a request can be merged. 
 
 ## The Project Board
 

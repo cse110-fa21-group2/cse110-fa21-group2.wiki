@@ -45,7 +45,7 @@ There are 6 columns to place tasks (GitHub Issues) in. The Board is automated so
 2. `In progress`: If you are assigned a task, decide who among the assignees will work on the task (could be multiple people) and move that task to the `In progress` panel so we know that it is being worked on and the assignees are aware of it. 
 3. `In review`: Pull requests and their linked issues are automatically moved to here. 
 4. `Done`: Closed pull requests get automatically moved to `Done`, and you can manually move things here if your task did not require a pull request. 
-5. `Canvas Assignments`: this lists all canvas assignments that are due. Most developers will not need to keep track of these as they will be broken down into subtasks as needed. 
+5. `Canvas Assignments`: this lists all canvas assignments that are due. Most developers will not need to keep track of these as they will be broken down into subtasks as needed. These will also be updated by Team Leads. 
 6. `Deprecated` is for any dropped tasks.
 
 ## Staging and Netlify

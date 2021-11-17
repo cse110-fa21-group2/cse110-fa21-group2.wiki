@@ -26,6 +26,8 @@ See [The Atlassian's article on story points](https://www.atlassian.com/agile/pr
 
 # Repo Overview
 
+**This will all be changed before 11/20/2021. We are having an internal meeting to refactor the repo.**
+
 ### The [`__tests__`](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/__tests__) folder
 Stores all files for e2e and unit testing
 

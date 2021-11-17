@@ -44,7 +44,7 @@ Stores all of our source files (JS, CSS, HTML files)
 Stores our Architectural Design Records (ADRs) and other, finalized (but fluid) design specs. 
 
 # Software Architecture
-EzPzRecipeManager (pronounced 'ehs pehs') is a SPA built with vanilla JS and Bootstrap. Recipes are fetched from TODO API.
+EzPzRecipeManager (pronounced 'ehs pehs') is a SPA built with vanilla JS and Bootstrap. Recipes are fetched from the Spoontacular API.
 
 See [Project Layout and Architecture](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Project-Layout) for more information.
 

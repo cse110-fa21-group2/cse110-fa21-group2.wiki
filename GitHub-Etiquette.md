@@ -17,9 +17,19 @@ When creating branches for a task (one or multiple GitHub Issues), please follow
 
 ## Pull Requests
 
-When you create a pull request for anything that isn't just documentation, follow the template format when applicable. Request at least two reviewers- any persons on the team are acceptable but try to request people who are associated with the task in some way. *Remember to link issues associated with the request.*
+1. [Faris Ashai](https://github.com/farisashai) **must be added to all Pull Requests now**, as he voluntarily requested to review everybody's code. He has the most experience in web dev and software engineering, and he is also the most available to give feedback on code. 
 
-**Documentation does not need a pull request and can be pushed directly to the main branch.**
+2. **Respond to Pull Request Comments as soon as possible**. In order to prevent pull requests from going stale, we expect you to respond PRs as soon as possible. We understand that you are all busy (so am I), but please try to review PR comments in 24 hours and respond. Fix the PR/Make a new one as soon as possible, and make sure to delete old PRs. 
+
+3. All Pull Requests must be under 100 lines of code, or only be for **a single task**. Pull requests need to be manually vetted, and if even a single thing is wrong with the pull request, it will be denied in order to preserve the stability of the codebase. So make sure your changes are small in each pull request. People are going to be looking over your code, and no one has the time or patience to sift through 500 lines of code. With HTML and some very specific files, it can't be helped, but almost all individual tasks should be completed by adding/altering very little code. 
+
+4. Follow the template.
+
+5. Documentation does not need a pull request and can be pushed directly to the main branch.
+
+6. Remember to link the GitHub Issue associated with the Pull Request.
+
+
 
 ### Criteria for merging pull requests
 

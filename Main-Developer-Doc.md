@@ -65,7 +65,7 @@ We follow the [W3Schools' style guide for HTML](https://www.w3schools.com/html/h
 # Testing Locally Quick Start
 
 1. Make sure you've `git pull`ed and have the most recent tests under the /__tests__ directory.
-2. In your terminal, run `npm install --save-dev jest babel-jest @babel/core @babel/preset-env puppeteer jest-puppeteer`. This installs necessary dependencies.
+2. In your terminal, run `npm install --save-dev`. This installs necessary dependencies. (If you are having trouble, use the Lab 8 setup command which will manually install jest and puppeteer). 
 3. Write your tests under existing or new files in `/__tests__`
 4. To run these tests only, run in your terminal: `npm test ./__tests__/{TEST_FILE_NAME_.js}`
 5. To run all tests (including those you wrote), run: `npm run test`

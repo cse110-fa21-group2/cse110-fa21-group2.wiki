@@ -9,7 +9,7 @@ Please choose the correct issue template for your issue to ensure assignees have
 
 ### Story Points
 
-The issue templates may ask for how many `story points` a task is worth. See [Estimating work with Story Points](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Main-Developer-Doc#estimating-work-with-story-points) on the Main Dev Doc for more info.
+The issue templates may ask for how many `story points` a task is worth. See [Estimating work with Story Points](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Main-Developer-Doc#estimating-work-with-story-points) on the Main Dev Doc for more info. **No issue should be created and assigned to individual persons that take more than 5 story points.**
 
 ## Branches
 

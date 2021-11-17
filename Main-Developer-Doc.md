@@ -54,11 +54,11 @@ We follow the [W3Schools' style guide for HTML](https://www.w3schools.com/html/h
 
 ## CSS
 
-TODO
+[StyleLint's styleguide for CSS](https://marketplace.visualstudio.com/items?itemName=stylelint.vscode-stylelint). Automatically checked using linter and VSCode extensions.
 
 ## JavaScript
 
-TODO
+[ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint). Automatically checked using linter and VSCode extensions. 
 
 # Testing Locally Quick Start
 

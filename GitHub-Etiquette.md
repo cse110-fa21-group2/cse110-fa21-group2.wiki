@@ -49,7 +49,4 @@ There are 6 columns to place tasks (GitHub Issues) in. The Board is automated so
 6. `Deprecated` is for any dropped tasks.
 
 ## Staging and Netlify
-
-TODO- Assigned to Faris
-
-## Production 
+We're using Netlify for building and deploying our project for staging and production. If there are any problems with the deployment, feel free to ping Faris.

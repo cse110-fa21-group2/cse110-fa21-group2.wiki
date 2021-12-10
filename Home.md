@@ -1,6 +1,6 @@
 # Current development status
 
-We have made the project pitch to our supervisor and are in development. We have completed 1 Agile sprint as of 11/14/2021, and are on track for two more. 
+Our project is in its final stretch and nearing completion. 
 
 # Wiki Overview 
 1. [Home](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki): That's this page. All the Quick Starts should be here (i.e. for testing, layout of project, dependencies, API, launching to production).
@@ -13,13 +13,9 @@ Add other pages as necessary. For example, if the API is involved and devs need 
 
 # Developer Quick Starts
 
-## GitHub Etiquette 
-
-## Project Layout
-
 ## Documenting
 
-Documentation will be generated using JSDoc into the out folder. Make sure your documentation is human readable, and conforming to [JSDoc standards](https://jsdoc.app/). 
+Documentation will be generated using JSDocs into the out folder. Make sure your documentation is human readable, and conforming to [JSDoc standards](https://jsdoc.app/). 
 See [GitHub Etiquette](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/GitHub-Etiquette) for rules and practices on documenting your work. 
 
 ## Developing

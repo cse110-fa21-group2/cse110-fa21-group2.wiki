@@ -26,16 +26,14 @@ See [The Atlassian's article on story points](https://www.atlassian.com/agile/pr
 
 # Repo Overview
 
-**This will all be changed before 11/20/2021. We are having an internal meeting to refactor the repo.**
-
 ### The [`__tests__`](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/__tests__) folder
 Stores all files for e2e and unit testing
 
 ### The [`admin`](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/admin) folder
 Stores all miscellaneous administrative work (i.e. brainstorming sheets, canvas assignments)
 
-### The [`proof of concept`](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/proof%20of%20concept)` folder
-Stores our exploratory/experimental code. This will eventually be moved out of the repo.
+### The [`out`](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/out)` folder
+Stores our JSDocs output. 
 
 ### The [`source`](https://github.com/cse110-fa21-group2/cse110-fa21-group2/tree/main/source) folder
 Stores all of our source files (JS, CSS, HTML files)
@@ -44,7 +42,7 @@ Stores all of our source files (JS, CSS, HTML files)
 Stores our Architectural Design Records (ADRs) and other, finalized (but fluid) design specs. 
 
 # Software Architecture
-EzPzRecipeManager (pronounced 'ehs pehs') is a SPA built with vanilla JS and Bootstrap. Recipes are fetched from the Spoontacular API.
+waterYouCooking is a SPA built with vanilla JS and Bootstrap. Recipes are fetched from the Spoontacular API.
 
 See [Project Layout and Architecture](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Project-Layout) for more information.
 

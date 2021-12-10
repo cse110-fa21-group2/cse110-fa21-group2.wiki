@@ -7,8 +7,7 @@ We have made the project pitch to our supervisor and are in development. We have
 2. [General Tips](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/General-and-Specific-tips): This is where we all put together tips and insights. For example, this goes over some good coding practices for our project as mentioned in lecture for quick reference.
 3. [GitHub Etiquette](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/GitHub-Etiquette): Goes over how we use GitHub Issues and the Project Board
 4. [Main Dev Doc](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Main-Developer-Doc): This is where function and file documentation will be, as well our style guide.
-5. [Project Layout](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Project-Layout): This is where the architecture designs will live.
-6. [Testing Locally and the Pipeline](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Testing-Locally-and-the-Pipeline): This is where we go over how to test locally, and how testing via GitHub Actions work (it should be very simple).
+5. [Testing Locally and the Pipeline](https://github.com/cse110-fa21-group2/cse110-fa21-group2/wiki/Testing-Locally-and-the-Pipeline): This is where we go over how to test locally, and how testing via GitHub Actions work (it should be very simple).
 
 Add other pages as necessary. For example, if the API is involved and devs need to know about how it works, you may want to put that into and "API" page.
 

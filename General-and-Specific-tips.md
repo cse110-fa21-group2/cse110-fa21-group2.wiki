@@ -1,7 +1,3 @@
-# Architecture 
-
-* 
-
 # Coding
 
 * Use synonym variables when the need arises (i.e. using inappropriate styling) to save time on refactoring, at the expense of **performance**
@@ -14,13 +10,4 @@
 * Make sure comments are compatible with JSDocs
 * Use editor comment annotation tools to gather patterned comments
 * Keep CSS and JS separated
-
-
-# Testing and Pipeline
-
-* Builds go to dev -> staging -> production
-
-# GitHub procedure
-
-* Make sure to **vet all pull requests**
 
